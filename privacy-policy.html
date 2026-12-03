@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — ReaderChatMultiStream</title>
+<style>
+:root{color-scheme:dark light;--bg:#0F0F23;--card:#1A1A38;--text:#F8FAFC;--muted:#CBD5E1;--line:#34345C;--accent:#FE2C55}
+@media (prefers-color-scheme:light){:root{--bg:#F8FAFC;--card:#EEF0F8;--text:#0F172A;--muted:#475569;--line:#CBD5E1;--accent:#C8102E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.3rem;margin:40px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+p,li{color:var(--text)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+code{background:var(--card);padding:1px 6px;border-radius:6px;font-size:.92em}
+ul{padding-left:22px}
+li{margin:6px 0}
+.table{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+td{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.links a{display:inline-block;min-height:48px;padding:12px 20px;border-radius:24px;background:var(--card);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body><main>
+<h1>Política de privacidad — ReaderChatMultiStream</h1>
+<p><strong>Última actualización:</strong> 2026-12-02 (versión 1.0: sin anuncios)</p>
+<p><em>English version: <a href="privacy-policy-en">privacy-policy-en</a>.</em></p>
+<p>ReaderChatMultiStream ("la app") lee en voz alta el chat de tus directos de TikTok y Twitch (Kick llegará en una actualización). Es gratuita. <strong>La versión actual no muestra anuncios</strong>; si una actualización los añade, esta política se actualizará antes de publicarla. Esta política explica qué datos se tratan y cuáles no.</p>
+<h2>Lo que se queda en tu teléfono</h2>
+<ul><li><strong>Mensajes del chat, nombres de usuarios, regalos y eventos</strong> de tus directos: se procesan solo en tu teléfono para leerlos en voz alta, se guardan en memoria (como máximo los 200 últimos) y se borran al cerrar la app. Nunca se envían a nosotros ni a terceros.</li><li><strong>Tus canales, ajustes, listas de moderación, contador e imagen de fondo</strong>: se guardan solo en tu teléfono y se excluyen de las copias de seguridad en la nube.</li><li><strong>La voz</strong> usa el motor de texto a voz de tu teléfono.</li><li><strong>La traducción</strong> (opcional, desactivada por defecto): si la activas, el idioma de cada mensaje se detecta y se traduce en tu teléfono. El texto del chat nunca se envía a nadie para traducirlo.</li></ul>
+<p>No tenemos servidores, no hay cuentas de usuario y no hay analítica. Solo recogemos <strong>informes de fallos</strong> (ver más abajo), y puedes apagarlos.</p>
+<h2>Con quién se conecta la app</h2>
+<div class="table"><table><thead><tr><th>Servicio</th><th>Para qué</th><th>Qué recibe</th></tr></thead><tbody><tr><td>TikTok y Twitch (y Kick cuando llegue)</td><td>Leer el chat público del canal que escribes</td><td>El nombre del canal y los datos técnicos de cualquier conexión a internet (dirección IP)</td></tr><tr><td>Euler Stream (<code>api.eulerstream.com</code>)</td><td>Firmar la conexión con el chat de TikTok, como hace la versión de escritorio</td><td>El número del directo de TikTok (no el nombre del canal ni el chat), el tipo de navegador simulado y la dirección IP</td></tr><tr><td>Google (AdMob)</td><td><strong>Todavía no se usa</strong>: solo cuando una versión muestre anuncios</td><td>Ver la sección siguiente</td></tr><tr><td>Google (Firebase Crashlytics)</td><td>Informes de fallos para corregir errores. <strong>Activo por defecto; se apaga en Ajustes → Privacidad → Enviar informes de errores</strong></td><td>El error y su traza, datos técnicos del teléfono y de la app (modelo, versión de Android y de la app, memoria y espacio libres, orientación, si tenía acceso root), un identificador de instalación de Firebase y la dirección IP. Nunca el chat, tus canales, nombres de usuarios ni tus ajustes</td></tr><tr><td>Google (ML Kit)</td><td><strong>Solo si aceptas la traducción</strong>: descargar una vez el modelo de idioma (ocupa unos 45 MB)</td><td>La dirección IP, un identificador de instalación de ML Kit y métricas técnicas del SDK (modelo del dispositivo, versión de Android y de la app, rendimiento de la traducción). Nunca el texto del chat</td></tr></tbody></table></div>
+<p>La app es <strong>no oficial</strong> y no está afiliada a TikTok, Twitch ni Kick.</p>
+<h2>Anuncios (Google AdMob) — todavía no activos</h2>
+<p><strong>La versión actual no muestra anuncios, no inicia el SDK de anuncios y no usa el identificador de publicidad.</strong> Esta sección describe cómo funcionarán cuando una actualización los active.</p>
+<p>La app mostrará banners de Google AdMob mientras esté abierta en pantalla. Nunca muestra anuncios en segundo plano, en la burbuja flotante ni en las notificaciones.</p>
+<p>Para servir, medir y prevenir fraude en los anuncios, el SDK de Google puede recoger:</p>
+<ul><li>el <strong>identificador de publicidad</strong> del dispositivo;</li><li>la <strong>dirección IP</strong> y la <strong>ubicación aproximada</strong> que se deduce de ella;</li><li>información del dispositivo y de interacción con los anuncios (impresiones, toques) y diagnósticos.</li></ul>
+<p>La app <strong>no</strong> envía a Google el contenido del chat, tus canales ni tus ajustes.</p>
+<p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, o en un estado de EE. UU. que lo exija, la app te pide tu consentimiento antes de mostrar anuncios. Puedes cambiar tu decisión en <strong>Ajustes → Anuncios y privacidad → Privacidad de anuncios</strong>. Si no aceptas la personalización, los anuncios son no personalizados. También puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Google de tu teléfono.</p>
+<p>Más información: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<h2>Informes de fallos (Firebase Crashlytics)</h2>
+<p>Si la app se cierra por un error o tiene un error grave, envía un informe a Firebase Crashlytics (Google) para que podamos corregirlo. El informe contiene el error, la parte del código donde ocurrió y datos técnicos del teléfono y de la app. <strong>No</strong> contiene mensajes del chat, nombres de canales o de usuarios ni tus ajustes, y no se usa para publicidad.</p>
+<ul><li>Está <strong>activado por defecto</strong>. Puedes apagarlo en <strong>Ajustes → Privacidad → Enviar informes de errores</strong> (la sección se llama «Anuncios y privacidad» en las versiones con anuncios); desde ese momento no se recoge ni se envía nada.</li><li>Google conserva los informes unos 90 días.</li></ul>
+<p>Más información: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<h2>Menores</h2>
+<p>La app no está dirigida a menores de 13 años.</p>
+<h2>Permisos</h2>
+<ul><li><strong>Notificaciones</strong>: para mostrar el estado de la lectura.</li><li><strong>Servicio en primer plano (reproducción multimedia)</strong>: para seguir leyendo el chat con la pantalla apagada o mientras usas otra app.</li><li><strong>Mostrar sobre otras apps</strong> (opcional, lo concedes tú): para la burbuja flotante con el chat.</li></ul>
+<h2>Cambios y contacto</h2>
+<p>Si esta política cambia, se actualizará esta página y la fecha de arriba. Contacto: <a href="mailto:helcode0596@gmail.com">helcode0596@gmail.com</a></p>
+</main></body>
+</html>
